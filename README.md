@@ -106,10 +106,10 @@ Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentatio
 
 | Feature | Read | Write |
 |---|---|---|
-| Browse | implemented: Joliet and Rock Ridge picked automatically | - |
-| Read data | implemented | - |
-| Symbolic links | implemented: Rock Ridge | - |
-| Times, mode, owner | implemented: Rock Ridge modes, owners and times | - |
+| Browse | generated images (`doc:tools/y5/diff-check.sh`): Joliet and Rock Ridge picked automatically; genisoimage images, both forms | - |
+| Read data | generated images (`doc:tools/y5/diff-check.sh`) | - |
+| Symbolic links | generated images (`doc:tools/y5/diff-check.sh`): Rock Ridge | - |
+| Times, mode, owner | generated images (`doc:tools/y5/diff-check.sh`): Rock Ridge modes, owners and times | - |
 | Journal | n/a | n/a |
 | Compression | n/a | n/a |
 | Create | - | not supported: an ISO image is authored whole (see atlas-optical); there is no in-place writer |

@@ -8,10 +8,16 @@
 use atlas_fs_core::capability::{Capabilities, Cell, Feature as F, Kind, Level as L};
 
 const ISO9660_READ: &[Cell] = &[
-    Cell::new(F::Browse, L::Implemented).note("Joliet and Rock Ridge picked automatically"),
-    Cell::new(F::ReadData, L::Implemented),
-    Cell::new(F::SymLinks, L::Implemented).note("Rock Ridge"),
-    Cell::new(F::Metadata, L::Implemented).note("Rock Ridge modes, owners and times"),
+    Cell::new(F::Browse, L::GeneratedImages)
+        .proof("doc:tools/y5/diff-check.sh")
+        .note("Joliet and Rock Ridge picked automatically; genisoimage images, both forms"),
+    Cell::new(F::ReadData, L::GeneratedImages).proof("doc:tools/y5/diff-check.sh"),
+    Cell::new(F::SymLinks, L::GeneratedImages)
+        .proof("doc:tools/y5/diff-check.sh")
+        .note("Rock Ridge"),
+    Cell::new(F::Metadata, L::GeneratedImages)
+        .proof("doc:tools/y5/diff-check.sh")
+        .note("Rock Ridge modes, owners and times"),
     Cell::new(F::Journal, L::NotApplicable),
     Cell::new(F::Compression, L::NotApplicable),
 ];
