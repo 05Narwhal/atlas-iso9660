@@ -984,3 +984,6 @@ impl FileSystem for Iso {
 
 #[cfg(test)]
 mod tests;
+
+mod capabilities;
+pub use capabilities::CAPABILITIES;

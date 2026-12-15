@@ -99,3 +99,18 @@ MPL-2.0 (see [LICENSE](LICENSE)). Releases before 26.1.1-a were published under 
 | [`atlas-bitlocker`](https://github.com/05Narwhal/atlas-bitlocker) | Read BitLocker encrypted volumes: FVE metadata, password and recovery-password unlock, AES-XTS and AES-CBC sector decryption |
 
 Made by Julian A. Loy · [julianloy.com](https://julianloy.com) · [Documentation](https://disk-atlas.julianloy.com/docs)
+## Capabilities
+
+<!-- capabilities:iso9660 -->
+**ISO 9660** (filesystem)
+
+| Feature | Read | Write |
+|---|---|---|
+| Browse | implemented: Joliet and Rock Ridge picked automatically | - |
+| Read data | implemented | - |
+| Symbolic links | implemented: Rock Ridge | - |
+| Times, mode, owner | implemented: Rock Ridge modes, owners and times | - |
+| Journal | n/a | n/a |
+| Compression | n/a | n/a |
+| Create | - | not supported: an ISO image is authored whole (see atlas-optical); there is no in-place writer |
+<!-- /capabilities:iso9660 -->
