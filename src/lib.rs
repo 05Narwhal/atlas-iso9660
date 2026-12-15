@@ -834,6 +834,10 @@ impl DirStream for IsoDir {
 }
 
 impl FileSystem for Iso {
+    fn capabilities(&self) -> Option<&'static atlas_fs_core::capability::Capabilities> {
+        crate::CAPABILITIES.first()
+    }
+
     fn info(&self) -> VolumeInfo {
         self.info.clone()
     }
