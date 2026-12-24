@@ -1,5 +1,10 @@
 # Changelog
 
+## 26.2.0-a
+
+- `FileSystem::capabilities` says what the crate can do, as data; the README table is generated from it.
+- Depends on the 26.2.0-a atlas crates.
+
 ## 26.1.1-a
 
 - Licence: MPL-2.0. The releases up to 26.0.x were published under MIT OR Apache-2.0 and keep that licence; the version moves to 26.1.1-a so the new licence is on crates.io.
